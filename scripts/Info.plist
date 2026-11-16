@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Multitool</string>
+    <key>CFBundleDisplayName</key><string>Multitool</string>
+    <key>CFBundleExecutable</key><string>Multitool</string>
+    <key>CFBundleIdentifier</key><string>local.multitool.app</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSMicrophoneUsageDescription</key><string>Used to record audio and voice-over when you start a recording.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Used to transcribe audio and make subtitles on this Mac.</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>macOS only reveals the Wi-Fi network name with location access. Also used for My Location on the map. Never stored or sent.</string>
+    <key>NSLocationUsageDescription</key><string>macOS only reveals the Wi-Fi network name with location access. Also used for My Location on the map. Never stored or sent.</string>
+    <key>NSCameraUsageDescription</key><string>Used to scan documents with a camera.</string>
+    <key>NSAppleEventsUsageDescription</key><string>Used to ask Finder and other apps to do things you request, like hiding desktop icons or converting a document.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key><string>Used to add sorted images to Photos albums when you ask.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Used to add sorted images to Photos albums when you ask.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Used to read battery levels of connected accessories.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>To read the files you choose and measure folder sizes.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>To read the files you choose and measure folder sizes.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Results are saved in your Downloads folder.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>To read the files you choose on external drives.</string>
+</dict>
+</plist>
