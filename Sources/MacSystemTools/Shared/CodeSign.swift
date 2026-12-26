@@ -16,7 +16,7 @@ struct SignatureInfo: Equatable {
         guard isSigned else { return .unsigned }
         if isAdHoc { return .adHoc }
         guard let leaf = authorities.first else { return .other }
-        if leaf == "Software Signing" { return .apple }
+        if leaf == "Software Signing" || leaf == "macOS Software Signing" { return .apple }
         if leaf.hasPrefix("Apple Mac OS Application Signing") || leaf.hasPrefix("Apple iPhone OS Application Signing") { return .appStore }
         if leaf.hasPrefix("Developer ID Application") { return .developerID }
         if leaf.hasPrefix("Apple Development") || leaf.hasPrefix("Mac Developer") { return .development }

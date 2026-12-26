@@ -34,6 +34,7 @@ TeamIdentifier=not set
     let apple = CodeSign.parse(appleOutput)
     #expect(apple.kind == .apple)
     #expect(apple.teamID == nil)
+    #expect(CodeSign.parse(appleOutput.replacingOccurrences(of: "=Software", with: "=macOS Software")).kind == .apple)
 
     let adhoc = CodeSign.parse("Identifier=foo\nSignature=adhoc\nTeamIdentifier=not set")
     #expect(adhoc.kind == .adHoc)

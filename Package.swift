@@ -22,5 +22,6 @@ let package = Package(
         .testTarget(name: "AppShellTests", dependencies: ["AppShell", "KitCore"], swiftSettings: v5),
     ]
     + toolModules.map { .target(name: $0, dependencies: ["KitCore"], swiftSettings: v5) }
+    + [.testTarget(name: "AllToolsTests", dependencies: ["KitCore"] + toolModules.map { Target.Dependency(stringLiteral: $0) }, swiftSettings: v5)]
     + toolModules.map { .testTarget(name: $0 + "Tests", dependencies: [.init(stringLiteral: $0), "KitCore"], swiftSettings: v5) }
 )
